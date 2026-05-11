@@ -1,0 +1,15 @@
+# 大文件和压缩包
+*.7z
+*.zip
+*.rar
+*.tar
+*.gz
+*.tflite
+*.pt
+*.pth
+
+# 文档（不推送到Git）
+*.pdf
+*.docx
+*.xlsx
+*.doc

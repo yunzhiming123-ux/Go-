@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "vitepress": "^2.0.0-alpha.17"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev Go语言入门指导",
+    "docs:build": "vitepress build Go语言入门指导",
+    "docs:preview": "vitepress preview Go语言入门指导"
+  },
+  "dependencies": {
+    "markdown-it-mathjax3": "^4.3.2"
+  }
+}
